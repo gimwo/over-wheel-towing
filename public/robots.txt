@@ -1,0 +1,22 @@
+# robots.txt for https://buckslandscapes.com/
+# Manage how search engines crawl and index the site
+User-agent: *
+Allow: /
+
+# Disallow internal or non-public directories
+Disallow: /node_modules/
+Disallow: /src/
+Disallow: /drafts/
+Disallow: /temp/
+Disallow: /api/
+
+# Allow important SEO files
+Allow: /manifest.json
+Allow: /sitemap.xml
+Allow: /robots.txt
+
+# Control crawler behavior
+Crawl-delay: 10
+
+# Sitemap reference
+Sitemap: https://buckslandscapes.com/sitemap.xml
